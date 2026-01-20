@@ -1,6 +1,7 @@
 # Mujoco Cockpit
 
 Monorepo for MuJoCo simulation with Neurosymbolic control and Web visualization.
+Based on *mujoco-python-base*.
 
 ## Structure
 - `backend/`: Python FastAPI + MuJoCo
