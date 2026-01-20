@@ -1,0 +1,24 @@
+[
+    {
+        "id": "walker_table",
+        "file": "walker_table.xml",
+        "name": "Walker Table (Quadruped)",
+        "description": "Standard quadruped robot on a table environment. Default scene.",
+        "tags": [
+            "quadruped",
+            "stable",
+            "demo"
+        ],
+        "default_controller": "quadruped"
+    },
+    {
+        "id": "walker_table_experimental",
+        "file": "walker_table.xml",
+        "name": "Walker Table (Exp)",
+        "description": "Same model but marked experimental.",
+        "tags": [
+            "experimental",
+            "quadruped"
+        ]
+    }
+]

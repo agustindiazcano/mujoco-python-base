@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# MuJoCo Cockpit
+backend/scenes/.cache/
+backend/scenes/__pycache__/
+backend/controllers/__pycache__/
+*.json
+!backend/scenes/scenes.json
+!package.json
+!tsconfig.json
+
+# IDE
+.vscode
+.idea
